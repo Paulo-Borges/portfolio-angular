@@ -22,12 +22,20 @@ export class ProjectService {
       imageUrl: 'Portifolio.png',
     },
     {
-      title: 'Temple /  C#  / REACT',
+      title: 'Temple /  C#',
       description:
         'Sistema Full Stack desenvolvido para gerenciamento de informações através de APIs RESTful. Implementado com React, .NET, Entity Framework Core e SQL Server, utilizando arquitetura em camadas, autenticação e boas práticas de desenvolvimento.',
       technologies: ['React', 'TailwindCss ', ' React-Router-Dom'],
       githubUrl: 'https://github.com/Paulo-Borges/temple.git',
       imageUrl: 'TempleBack2026.png',
+    },
+     {
+      title: 'Temple /  REACT',
+      description:
+        'Sistema Full Stack desenvolvido para gerenciamento de informações através de APIs RESTful. Implementado com React, .NET, Entity Framework Core e SQL Server, utilizando arquitetura em camadas, autenticação e boas práticas de desenvolvimento.',
+      technologies: ['React', 'TailwindCss ', ' React-Router-Dom'],
+      githubUrl: 'https://github.com/Paulo-Borges/temple.git',
+      imageUrl: 'emConstrucao.jpg',
     },
     {
       title: 'baseBack  /  C# / .NET',
