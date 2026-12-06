@@ -29,13 +29,13 @@ export class ProjectService {
       githubUrl: 'https://github.com/Paulo-Borges/temple.git',
       imageUrl: 'TempleBack2026.png',
     },
-     {
+    {
       title: 'Temple /  REACT',
       description:
         'Sistema web para a gestão de igrejas: matriz e filiais, membros, cargos eclesiásticos, perfis de acesso, aniversariantes, certificados e financeiro.O projeto é construído passo a passo, como um curso, com foco em boas práticas de C#/.NET e React/TypeScript: arquitetura limpa, tipagem forte, validação em camadas e segurança desde o início., Entity Framework Core e SQL Server, utilizando arquitetura em camadas, autenticação e boas práticas de desenvolvimento.',
       technologies: ['React', 'TailwindCss ', ' React-Router-Dom', 'Claude Code'],
       githubUrl: 'https://github.com/Paulo-Borges/temple.git',
-      imageUrl: 'emConstrucao.jpg',
+      imageUrl: 'TempleFront.png',
     },
     {
       title: 'baseBack  /  C# / .NET',
