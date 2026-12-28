@@ -53,6 +53,15 @@ export class ProjectService {
       githubUrl: 'https://github.com/Paulo-Borges/baseFront.git',
       imageUrl: 'baseFront.jpeg',
     },
+       {
+      title: 'sistemaHotel  /  JAVA',
+      description:
+        'Java Front',
+
+      technologies: ['Java ', 'Spring Boot '],
+      githubUrl: 'https://github.com/Paulo-Borges/SistemaHotel.git',
+      imageUrl: 'emConstrucao.jpg',
+    },
   ];
 
   getProjects(): Project[] {
